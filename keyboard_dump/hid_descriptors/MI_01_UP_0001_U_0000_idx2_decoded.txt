@@ -1,0 +1,11 @@
+05 01            ; Usage Page 0x1 (Generic Desktop)
+09 00            ; Usage 0x0
+a1 01            ; Collection 0x01 (Application)
+  85 05            ; Report ID 0x5
+  09 03            ; Usage 0x3
+  15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+  26 ff 00         ; Logical Maximum 0xFF (signed=255, unsigned=255)
+  75 08            ; Report Size 0x8
+  95 15            ; Report Count 0x15
+  81 00            ; Input 0x00 (Data, Array, Abs)
+c0               ; End Collection 0x00

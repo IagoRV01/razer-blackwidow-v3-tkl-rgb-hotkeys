@@ -1,0 +1,12 @@
+05 0c            ; Usage Page 0xC (Consumer)
+09 01            ; Usage 0x1
+a1 01            ; Collection 0x01 (Application)
+  85 02            ; Report ID 0x2
+  19 00            ; Usage Minimum 0x0
+  2a 3c 02         ; Usage Maximum 0x23C
+  15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+  26 3c 02         ; Logical Maximum 0x23C (signed=572, unsigned=572)
+  75 10            ; Report Size 0x10
+  95 01            ; Report Count 0x1
+  81 00            ; Input 0x00 (Data, Array, Abs)
+c0               ; End Collection 0x00

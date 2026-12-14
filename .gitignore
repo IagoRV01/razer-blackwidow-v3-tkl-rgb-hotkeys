@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+config.json
+razer_rgb_hotkeys/tray_icon.ico

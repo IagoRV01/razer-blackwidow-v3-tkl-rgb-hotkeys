@@ -1,0 +1,1778 @@
+{
+  "lamp_count": 88,
+  "bounding_box_mm": {
+    "width": 326.18,
+    "height": 154.85,
+    "depth": 42.11
+  },
+  "bounding_box_um": {
+    "width": 326180,
+    "height": 154850,
+    "depth": 42110
+  },
+  "lamp_array_kind": 1,
+  "min_update_interval_us": 33333,
+  "max_fps_spec": 30.0,
+  "lamps": [
+    {
+      "lamp_id": 0,
+      "x_um": 16760,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 16.76,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x29",
+      "hid_usage_int": 41,
+      "key_label_es": "Esc"
+    },
+    {
+      "lamp_id": 1,
+      "x_um": 54760,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 54.76,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x3A",
+      "hid_usage_int": 58,
+      "key_label_es": "F1"
+    },
+    {
+      "lamp_id": 2,
+      "x_um": 73760,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 73.76,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x3B",
+      "hid_usage_int": 59,
+      "key_label_es": "F2"
+    },
+    {
+      "lamp_id": 3,
+      "x_um": 92760,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 92.76,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x3C",
+      "hid_usage_int": 60,
+      "key_label_es": "F3"
+    },
+    {
+      "lamp_id": 4,
+      "x_um": 111760,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 111.76,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x3D",
+      "hid_usage_int": 61,
+      "key_label_es": "F4"
+    },
+    {
+      "lamp_id": 5,
+      "x_um": 140260,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 140.26,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x3E",
+      "hid_usage_int": 62,
+      "key_label_es": "F5"
+    },
+    {
+      "lamp_id": 6,
+      "x_um": 159260,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 159.26,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x3F",
+      "hid_usage_int": 63,
+      "key_label_es": "F6"
+    },
+    {
+      "lamp_id": 7,
+      "x_um": 178260,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 178.26,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x40",
+      "hid_usage_int": 64,
+      "key_label_es": "F7"
+    },
+    {
+      "lamp_id": 8,
+      "x_um": 197260,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 197.26,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x41",
+      "hid_usage_int": 65,
+      "key_label_es": "F8"
+    },
+    {
+      "lamp_id": 9,
+      "x_um": 225760,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 225.76,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x42",
+      "hid_usage_int": 66,
+      "key_label_es": "F9"
+    },
+    {
+      "lamp_id": 10,
+      "x_um": 244760,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 244.76,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x43",
+      "hid_usage_int": 67,
+      "key_label_es": "F10"
+    },
+    {
+      "lamp_id": 11,
+      "x_um": 263760,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 263.76,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x44",
+      "hid_usage_int": 68,
+      "key_label_es": "F11"
+    },
+    {
+      "lamp_id": 12,
+      "x_um": 282760,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 282.76,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x45",
+      "hid_usage_int": 69,
+      "key_label_es": "F12"
+    },
+    {
+      "lamp_id": 13,
+      "x_um": 308660,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 308.66,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x46",
+      "hid_usage_int": 70,
+      "key_label_es": "PrtSc"
+    },
+    {
+      "lamp_id": 14,
+      "x_um": 327660,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 327.66,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x47",
+      "hid_usage_int": 71,
+      "key_label_es": "ScrLk"
+    },
+    {
+      "lamp_id": 15,
+      "x_um": 346660,
+      "y_um": 14180,
+      "z_um": 4211,
+      "x_mm": 346.66,
+      "y_mm": 14.18,
+      "z_mm": 4.21,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x48",
+      "hid_usage_int": 72,
+      "key_label_es": "Pause"
+    },
+    {
+      "lamp_id": 16,
+      "x_um": 16760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 16.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x35",
+      "hid_usage_int": 53,
+      "key_label_es": "º (ª)"
+    },
+    {
+      "lamp_id": 17,
+      "x_um": 35760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 35.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x1E",
+      "hid_usage_int": 30,
+      "key_label_es": "1"
+    },
+    {
+      "lamp_id": 18,
+      "x_um": 54760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 54.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x1F",
+      "hid_usage_int": 31,
+      "key_label_es": "2"
+    },
+    {
+      "lamp_id": 19,
+      "x_um": 73760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 73.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x20",
+      "hid_usage_int": 32,
+      "key_label_es": "3"
+    },
+    {
+      "lamp_id": 20,
+      "x_um": 92760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 92.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x21",
+      "hid_usage_int": 33,
+      "key_label_es": "4"
+    },
+    {
+      "lamp_id": 21,
+      "x_um": 111760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 111.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x22",
+      "hid_usage_int": 34,
+      "key_label_es": "5"
+    },
+    {
+      "lamp_id": 22,
+      "x_um": 130760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 130.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x23",
+      "hid_usage_int": 35,
+      "key_label_es": "6"
+    },
+    {
+      "lamp_id": 23,
+      "x_um": 149760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 149.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x24",
+      "hid_usage_int": 36,
+      "key_label_es": "7"
+    },
+    {
+      "lamp_id": 24,
+      "x_um": 168760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 168.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x25",
+      "hid_usage_int": 37,
+      "key_label_es": "8"
+    },
+    {
+      "lamp_id": 25,
+      "x_um": 187760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 187.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x26",
+      "hid_usage_int": 38,
+      "key_label_es": "9"
+    },
+    {
+      "lamp_id": 26,
+      "x_um": 206760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 206.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x27",
+      "hid_usage_int": 39,
+      "key_label_es": "0"
+    },
+    {
+      "lamp_id": 27,
+      "x_um": 225760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 225.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x2D",
+      "hid_usage_int": 45,
+      "key_label_es": "' (?)"
+    },
+    {
+      "lamp_id": 28,
+      "x_um": 244760,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 244.76,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x2E",
+      "hid_usage_int": 46,
+      "key_label_es": "¡ (¿)"
+    },
+    {
+      "lamp_id": 29,
+      "x_um": 273260,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 273.26,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x2A",
+      "hid_usage_int": 42,
+      "key_label_es": "Backspace"
+    },
+    {
+      "lamp_id": 30,
+      "x_um": 308660,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 308.66,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x49",
+      "hid_usage_int": 73,
+      "key_label_es": "Insert"
+    },
+    {
+      "lamp_id": 31,
+      "x_um": 327660,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 327.66,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x4A",
+      "hid_usage_int": 74,
+      "key_label_es": "Home"
+    },
+    {
+      "lamp_id": 32,
+      "x_um": 346660,
+      "y_um": 39480,
+      "z_um": 4033,
+      "x_mm": 346.66,
+      "y_mm": 39.48,
+      "z_mm": 4.03,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x4B",
+      "hid_usage_int": 75,
+      "key_label_es": "PgUp"
+    },
+    {
+      "lamp_id": 33,
+      "x_um": 21510,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 21.51,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x2B",
+      "hid_usage_int": 43,
+      "key_label_es": "Tab"
+    },
+    {
+      "lamp_id": 34,
+      "x_um": 45260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 45.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x14",
+      "hid_usage_int": 20,
+      "key_label_es": "Q"
+    },
+    {
+      "lamp_id": 35,
+      "x_um": 64260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 64.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x1A",
+      "hid_usage_int": 26,
+      "key_label_es": "W"
+    },
+    {
+      "lamp_id": 36,
+      "x_um": 83260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 83.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x08",
+      "hid_usage_int": 8,
+      "key_label_es": "E"
+    },
+    {
+      "lamp_id": 37,
+      "x_um": 102260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 102.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x15",
+      "hid_usage_int": 21,
+      "key_label_es": "R"
+    },
+    {
+      "lamp_id": 38,
+      "x_um": 121260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 121.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x17",
+      "hid_usage_int": 23,
+      "key_label_es": "T"
+    },
+    {
+      "lamp_id": 39,
+      "x_um": 140260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 140.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x1C",
+      "hid_usage_int": 28,
+      "key_label_es": "Y"
+    },
+    {
+      "lamp_id": 40,
+      "x_um": 159260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 159.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x18",
+      "hid_usage_int": 24,
+      "key_label_es": "U"
+    },
+    {
+      "lamp_id": 41,
+      "x_um": 178260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 178.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x0C",
+      "hid_usage_int": 12,
+      "key_label_es": "I"
+    },
+    {
+      "lamp_id": 42,
+      "x_um": 197260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 197.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x12",
+      "hid_usage_int": 18,
+      "key_label_es": "O"
+    },
+    {
+      "lamp_id": 43,
+      "x_um": 216260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 216.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x13",
+      "hid_usage_int": 19,
+      "key_label_es": "P"
+    },
+    {
+      "lamp_id": 44,
+      "x_um": 235260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 235.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x2F",
+      "hid_usage_int": 47,
+      "key_label_es": "` (^)"
+    },
+    {
+      "lamp_id": 45,
+      "x_um": 254260,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 254.26,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x30",
+      "hid_usage_int": 48,
+      "key_label_es": "+ (*)"
+    },
+    {
+      "lamp_id": 46,
+      "x_um": 280380,
+      "y_um": 67980,
+      "z_um": 3617,
+      "x_mm": 280.38,
+      "y_mm": 67.98,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x28",
+      "hid_usage_int": 40,
+      "key_label_es": "Enter"
+    },
+    {
+      "lamp_id": 47,
+      "x_um": 308660,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 308.66,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x4C",
+      "hid_usage_int": 76,
+      "key_label_es": "Delete"
+    },
+    {
+      "lamp_id": 48,
+      "x_um": 327660,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 327.66,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x4D",
+      "hid_usage_int": 77,
+      "key_label_es": "End"
+    },
+    {
+      "lamp_id": 49,
+      "x_um": 346660,
+      "y_um": 58480,
+      "z_um": 3617,
+      "x_mm": 346.66,
+      "y_mm": 58.48,
+      "z_mm": 3.62,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x4E",
+      "hid_usage_int": 78,
+      "key_label_es": "PgDn"
+    },
+    {
+      "lamp_id": 50,
+      "x_um": 23880,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 23.88,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x39",
+      "hid_usage_int": 57,
+      "key_label_es": "CapsLock"
+    },
+    {
+      "lamp_id": 51,
+      "x_um": 50010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 50.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x04",
+      "hid_usage_int": 4,
+      "key_label_es": "A"
+    },
+    {
+      "lamp_id": 52,
+      "x_um": 69010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 69.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x16",
+      "hid_usage_int": 22,
+      "key_label_es": "S"
+    },
+    {
+      "lamp_id": 53,
+      "x_um": 88010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 88.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x07",
+      "hid_usage_int": 7,
+      "key_label_es": "D"
+    },
+    {
+      "lamp_id": 54,
+      "x_um": 107010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 107.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x09",
+      "hid_usage_int": 9,
+      "key_label_es": "F"
+    },
+    {
+      "lamp_id": 55,
+      "x_um": 126010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 126.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x0A",
+      "hid_usage_int": 10,
+      "key_label_es": "G"
+    },
+    {
+      "lamp_id": 56,
+      "x_um": 145010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 145.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x0B",
+      "hid_usage_int": 11,
+      "key_label_es": "H"
+    },
+    {
+      "lamp_id": 57,
+      "x_um": 164010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 164.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x0D",
+      "hid_usage_int": 13,
+      "key_label_es": "J"
+    },
+    {
+      "lamp_id": 58,
+      "x_um": 183010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 183.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x0E",
+      "hid_usage_int": 14,
+      "key_label_es": "K"
+    },
+    {
+      "lamp_id": 59,
+      "x_um": 202010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 202.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x0F",
+      "hid_usage_int": 15,
+      "key_label_es": "L"
+    },
+    {
+      "lamp_id": 60,
+      "x_um": 221010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 221.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x33",
+      "hid_usage_int": 51,
+      "key_label_es": "Ñ"
+    },
+    {
+      "lamp_id": 61,
+      "x_um": 240010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 240.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x34",
+      "hid_usage_int": 52,
+      "key_label_es": "´ (¨)"
+    },
+    {
+      "lamp_id": 62,
+      "x_um": 259010,
+      "y_um": 77480,
+      "z_um": 3417,
+      "x_mm": 259.01,
+      "y_mm": 77.48,
+      "z_mm": 3.42,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x32",
+      "hid_usage_int": 50,
+      "key_label_es": "Ç"
+    },
+    {
+      "lamp_id": 63,
+      "x_um": 19130,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 19.13,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0xE1",
+      "hid_usage_int": 225,
+      "key_label_es": "LShift"
+    },
+    {
+      "lamp_id": 64,
+      "x_um": 40510,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 40.51,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x64",
+      "hid_usage_int": 100,
+      "key_label_es": "< (>)"
+    },
+    {
+      "lamp_id": 65,
+      "x_um": 59510,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 59.51,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x1D",
+      "hid_usage_int": 29,
+      "key_label_es": "Z"
+    },
+    {
+      "lamp_id": 66,
+      "x_um": 78510,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 78.51,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x1B",
+      "hid_usage_int": 27,
+      "key_label_es": "X"
+    },
+    {
+      "lamp_id": 67,
+      "x_um": 97510,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 97.51,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x06",
+      "hid_usage_int": 6,
+      "key_label_es": "C"
+    },
+    {
+      "lamp_id": 68,
+      "x_um": 116540,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 116.54,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x19",
+      "hid_usage_int": 25,
+      "key_label_es": "V"
+    },
+    {
+      "lamp_id": 69,
+      "x_um": 135510,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 135.51,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x05",
+      "hid_usage_int": 5,
+      "key_label_es": "B"
+    },
+    {
+      "lamp_id": 70,
+      "x_um": 154510,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 154.51,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x11",
+      "hid_usage_int": 17,
+      "key_label_es": "N"
+    },
+    {
+      "lamp_id": 71,
+      "x_um": 173510,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 173.51,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x10",
+      "hid_usage_int": 16,
+      "key_label_es": "M"
+    },
+    {
+      "lamp_id": 72,
+      "x_um": 192510,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 192.51,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x36",
+      "hid_usage_int": 54,
+      "key_label_es": ","
+    },
+    {
+      "lamp_id": 73,
+      "x_um": 211510,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 211.51,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x37",
+      "hid_usage_int": 55,
+      "key_label_es": "."
+    },
+    {
+      "lamp_id": 74,
+      "x_um": 230510,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 230.51,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x38",
+      "hid_usage_int": 56,
+      "key_label_es": "-"
+    },
+    {
+      "lamp_id": 75,
+      "x_um": 266130,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 266.13,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0xE5",
+      "hid_usage_int": 229,
+      "key_label_es": "RShift"
+    },
+    {
+      "lamp_id": 76,
+      "x_um": 327660,
+      "y_um": 96480,
+      "z_um": 3402,
+      "x_mm": 327.66,
+      "y_mm": 96.48,
+      "z_mm": 3.4,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x52",
+      "hid_usage_int": 82,
+      "key_label_es": "Up"
+    },
+    {
+      "lamp_id": 77,
+      "x_um": 19120,
+      "y_um": 115480,
+      "z_um": 3308,
+      "x_mm": 19.12,
+      "y_mm": 115.48,
+      "z_mm": 3.31,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0xE0",
+      "hid_usage_int": 224,
+      "key_label_es": "LCtrl"
+    },
+    {
+      "lamp_id": 78,
+      "x_um": 42860,
+      "y_um": 115480,
+      "z_um": 3308,
+      "x_mm": 42.86,
+      "y_mm": 115.48,
+      "z_mm": 3.31,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0xE3",
+      "hid_usage_int": 227,
+      "key_label_es": "LWin"
+    },
+    {
+      "lamp_id": 79,
+      "x_um": 66620,
+      "y_um": 115480,
+      "z_um": 3308,
+      "x_mm": 66.62,
+      "y_mm": 115.48,
+      "z_mm": 3.31,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0xE2",
+      "hid_usage_int": 226,
+      "key_label_es": "LAlt"
+    },
+    {
+      "lamp_id": 80,
+      "x_um": 137870,
+      "y_um": 115480,
+      "z_um": 3308,
+      "x_mm": 137.87,
+      "y_mm": 115.48,
+      "z_mm": 3.31,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x2C",
+      "hid_usage_int": 44,
+      "key_label_es": "Space"
+    },
+    {
+      "lamp_id": 81,
+      "x_um": 209120,
+      "y_um": 115480,
+      "z_um": 3308,
+      "x_mm": 209.12,
+      "y_mm": 115.48,
+      "z_mm": 3.31,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0xE6",
+      "hid_usage_int": 230,
+      "key_label_es": "AltGr"
+    },
+    {
+      "lamp_id": 82,
+      "x_um": 232860,
+      "y_um": 115480,
+      "z_um": 3308,
+      "x_mm": 232.86,
+      "y_mm": 115.48,
+      "z_mm": 3.31,
+      "update_latency_us": 1000,
+      "purposes": 4,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x00",
+      "hid_usage_int": 0,
+      "key_label_es": "Fn"
+    },
+    {
+      "lamp_id": 83,
+      "x_um": 256620,
+      "y_um": 115480,
+      "z_um": 3308,
+      "x_mm": 256.62,
+      "y_mm": 115.48,
+      "z_mm": 3.31,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x65",
+      "hid_usage_int": 101,
+      "key_label_es": "Menu"
+    },
+    {
+      "lamp_id": 84,
+      "x_um": 280360,
+      "y_um": 115480,
+      "z_um": 3308,
+      "x_mm": 280.36,
+      "y_mm": 115.48,
+      "z_mm": 3.31,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0xE4",
+      "hid_usage_int": 228,
+      "key_label_es": "RCtrl"
+    },
+    {
+      "lamp_id": 85,
+      "x_um": 308660,
+      "y_um": 115480,
+      "z_um": 3308,
+      "x_mm": 308.66,
+      "y_mm": 115.48,
+      "z_mm": 3.31,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x50",
+      "hid_usage_int": 80,
+      "key_label_es": "Left"
+    },
+    {
+      "lamp_id": 86,
+      "x_um": 327660,
+      "y_um": 115480,
+      "z_um": 3308,
+      "x_mm": 327.66,
+      "y_mm": 115.48,
+      "z_mm": 3.31,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x51",
+      "hid_usage_int": 81,
+      "key_label_es": "Down"
+    },
+    {
+      "lamp_id": 87,
+      "x_um": 346660,
+      "y_um": 115480,
+      "z_um": 3308,
+      "x_mm": 346.66,
+      "y_mm": 115.48,
+      "z_mm": 3.31,
+      "update_latency_us": 1000,
+      "purposes": 1,
+      "levels_rgb": [
+        255,
+        255,
+        255
+      ],
+      "programmable": true,
+      "hid_usage_id": "0x4F",
+      "hid_usage_int": 79,
+      "key_label_es": "Right"
+    }
+  ]
+}

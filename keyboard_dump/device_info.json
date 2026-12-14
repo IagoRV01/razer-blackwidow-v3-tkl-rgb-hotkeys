@@ -1,0 +1,378 @@
+{
+  "dumped_at": "2026-12-14T16:35:10",
+  "device": {
+    "product_name": "Razer BlackWidow V3 Tenkeyless",
+    "manufacturer": "Razer",
+    "vid": "0x1532",
+    "pid": "0x0A24",
+    "usb_bcd_device": "0x0200",
+    "firmware_version": "v1.2.0.0",
+    "serial_number": "REDACTED_SERIAL",
+    "layout_raw_hex": "1080",
+    "layout_decoded": "Spanish (Europe) ISO, Quartz",
+    "current_brightness": 255
+  },
+  "pnp_devices": [
+    {
+      "Class": "HIDClass",
+      "FriendlyName": "Dispositivo de entrada USB",
+      "InstanceId": "USB\\VID_1532&PID_0A24&MI_00\\7&1C8F0DA5&0&0000",
+      "Manufacturer": "(Dispositivos de sistema estándar)",
+      "Status": "OK",
+      "Service": "HidUsb"
+    },
+    {
+      "Class": "USB",
+      "FriendlyName": "Dispositivo compuesto USB",
+      "InstanceId": "USB\\VID_1532&PID_0A24\\6&3365FBAF&0&14",
+      "Manufacturer": "(Controladora de host USB estándar)",
+      "Status": "OK",
+      "Service": "usbccgp"
+    },
+    {
+      "Class": "Mouse",
+      "FriendlyName": "Mouse compatible con HID",
+      "InstanceId": "HID\\VID_1532&PID_0A24&MI_02\\8&21992F49&0&0000",
+      "Manufacturer": "Microsoft",
+      "Status": "OK",
+      "Service": "mouhid"
+    },
+    {
+      "Class": "HIDClass",
+      "FriendlyName": "Dispositivo de entrada USB",
+      "InstanceId": "USB\\VID_1532&PID_0A24&MI_01\\7&1C8F0DA5&0&0001",
+      "Manufacturer": "(Dispositivos de sistema estándar)",
+      "Status": "OK",
+      "Service": "HidUsb"
+    },
+    {
+      "Class": "HIDClass",
+      "FriendlyName": "Dispositivo compatible con HID",
+      "InstanceId": "HID\\VID_1532&PID_0A24&MI_03&COL01\\8&395CBB8E&0&0000",
+      "Manufacturer": "(Dispositivos de sistema estándar)",
+      "Status": "OK",
+      "Service": null
+    },
+    {
+      "Class": "HIDClass",
+      "FriendlyName": "Razer BlackWidow V3 Tenkeyless",
+      "InstanceId": "USB\\VID_1532&PID_0A24&MI_02\\7&1C8F0DA5&0&0002",
+      "Manufacturer": "Razer Inc",
+      "Status": "OK",
+      "Service": "HidUsb"
+    },
+    {
+      "Class": "HIDClass",
+      "FriendlyName": "Dispositivo compatible con HID",
+      "InstanceId": "HID\\VID_1532&PID_0A24&MI_01&COL05\\8&7BF34E0&0&0004",
+      "Manufacturer": "(Dispositivos de sistema estándar)",
+      "Status": "OK",
+      "Service": null
+    },
+    {
+      "Class": "HIDClass",
+      "FriendlyName": "Dispositivo de control del consumidor compatible con HID",
+      "InstanceId": "HID\\VID_1532&PID_0A24&MI_03&COL02\\8&395CBB8E&0&0001",
+      "Manufacturer": "Microsoft",
+      "Status": "OK",
+      "Service": null
+    },
+    {
+      "Class": "HIDClass",
+      "FriendlyName": "Dispositivo compatible con HID",
+      "InstanceId": "HID\\VID_1532&PID_0A24&MI_01&COL04\\8&7BF34E0&0&0003",
+      "Manufacturer": "(Dispositivos de sistema estándar)",
+      "Status": "OK",
+      "Service": null
+    },
+    {
+      "Class": "HIDClass",
+      "FriendlyName": "Controlador del sistema compatible con HID",
+      "InstanceId": "HID\\VID_1532&PID_0A24&MI_01&COL03\\8&7BF34E0&0&0002",
+      "Manufacturer": "(Dispositivos de sistema estándar)",
+      "Status": "OK",
+      "Service": null
+    },
+    {
+      "Class": "HIDClass",
+      "FriendlyName": "Dispositivo de control del consumidor compatible con HID",
+      "InstanceId": "HID\\VID_1532&PID_0A24&MI_01&COL02\\8&7BF34E0&0&0001",
+      "Manufacturer": "Microsoft",
+      "Status": "OK",
+      "Service": null
+    },
+    {
+      "Class": "Keyboard",
+      "FriendlyName": "Dispositivo de teclado HID",
+      "InstanceId": "HID\\VID_1532&PID_0A24&MI_01&COL01\\8&7BF34E0&0&0000",
+      "Manufacturer": "(Teclados estándar)",
+      "Status": "OK",
+      "Service": "kbdhid"
+    },
+    {
+      "Class": "HIDClass",
+      "FriendlyName": "Dispositivo de entrada USB",
+      "InstanceId": "USB\\VID_1532&PID_0A24&MI_03\\7&1C8F0DA5&0&0003",
+      "Manufacturer": "(Dispositivos de sistema estándar)",
+      "Status": "OK",
+      "Service": "HidUsb"
+    },
+    {
+      "Class": "Keyboard",
+      "FriendlyName": "Dispositivo de teclado HID",
+      "InstanceId": "HID\\VID_1532&PID_0A24&MI_00\\8&1F82C125&0&0000",
+      "Manufacturer": "(Teclados estándar)",
+      "Status": "OK",
+      "Service": "kbdhid"
+    }
+  ],
+  "hid_interfaces": [
+    {
+      "index": 0,
+      "interface_number": 1,
+      "usage_page": "0x0001",
+      "usage": "0x0080",
+      "vendor_id": "0x1532",
+      "product_id": "0x0A24",
+      "release_number": "0x0200",
+      "manufacturer": "Razer",
+      "product": "Razer BlackWidow V3 Tenkeyless",
+      "path": "\\\\?\\HID#VID_1532&PID_0A24&MI_01&Col03#8&7bf34e0&0&0002#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "descriptor_bytes": 29,
+      "descriptor_bin": "hid_descriptors\\MI_01_UP_0001_U_0080_idx0.bin",
+      "descriptor_txt": "hid_descriptors\\MI_01_UP_0001_U_0080_idx0_decoded.txt"
+    },
+    {
+      "index": 1,
+      "interface_number": 1,
+      "usage_page": "0x0001",
+      "usage": "0x0000",
+      "vendor_id": "0x1532",
+      "product_id": "0x0A24",
+      "release_number": "0x0200",
+      "manufacturer": "Razer",
+      "product": "Razer BlackWidow V3 Tenkeyless",
+      "path": "\\\\?\\HID#VID_1532&PID_0A24&MI_01&Col04#8&7bf34e0&0&0003#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "descriptor_bytes": 22,
+      "descriptor_bin": "hid_descriptors\\MI_01_UP_0001_U_0000_idx1.bin",
+      "descriptor_txt": "hid_descriptors\\MI_01_UP_0001_U_0000_idx1_decoded.txt"
+    },
+    {
+      "index": 2,
+      "interface_number": 1,
+      "usage_page": "0x0001",
+      "usage": "0x0000",
+      "vendor_id": "0x1532",
+      "product_id": "0x0A24",
+      "release_number": "0x0200",
+      "manufacturer": "Razer",
+      "product": "Razer BlackWidow V3 Tenkeyless",
+      "path": "\\\\?\\HID#VID_1532&PID_0A24&MI_01&Col05#8&7bf34e0&0&0004#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "descriptor_bytes": 22,
+      "descriptor_bin": "hid_descriptors\\MI_01_UP_0001_U_0000_idx2.bin",
+      "descriptor_txt": "hid_descriptors\\MI_01_UP_0001_U_0000_idx2_decoded.txt"
+    },
+    {
+      "index": 3,
+      "interface_number": 1,
+      "usage_page": "0x0001",
+      "usage": "0x0006",
+      "vendor_id": "0x1532",
+      "product_id": "0x0A24",
+      "release_number": "0x0200",
+      "manufacturer": "Razer",
+      "product": "Razer BlackWidow V3 Tenkeyless",
+      "path": "\\\\?\\HID#VID_1532&PID_0A24&MI_01&Col01#8&7bf34e0&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}\\KBD",
+      "descriptor_bytes": 61,
+      "descriptor_bin": "hid_descriptors\\MI_01_UP_0001_U_0006_idx3.bin",
+      "descriptor_txt": "hid_descriptors\\MI_01_UP_0001_U_0006_idx3_decoded.txt"
+    },
+    {
+      "index": 4,
+      "interface_number": 0,
+      "usage_page": "0x0001",
+      "usage": "0x0006",
+      "vendor_id": "0x1532",
+      "product_id": "0x0A24",
+      "release_number": "0x0200",
+      "manufacturer": "Razer",
+      "product": "Razer BlackWidow V3 Tenkeyless",
+      "path": "\\\\?\\HID#VID_1532&PID_0A24&MI_00#8&1f82c125&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}\\KBD",
+      "descriptor_bytes": 66,
+      "descriptor_bin": "hid_descriptors\\MI_00_UP_0001_U_0006_idx4.bin",
+      "descriptor_txt": "hid_descriptors\\MI_00_UP_0001_U_0006_idx4_decoded.txt"
+    },
+    {
+      "index": 5,
+      "interface_number": 3,
+      "usage_page": "0x0059",
+      "usage": "0x0001",
+      "vendor_id": "0x1532",
+      "product_id": "0x0A24",
+      "release_number": "0x0200",
+      "manufacturer": "Razer",
+      "product": "Razer BlackWidow V3 Tenkeyless",
+      "path": "\\\\?\\HID#VID_1532&PID_0A24&MI_03&Col01#8&395cbb8e&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "descriptor_bytes": 325,
+      "descriptor_bin": "hid_descriptors\\MI_03_UP_0059_U_0001_idx5.bin",
+      "descriptor_txt": "hid_descriptors\\MI_03_UP_0059_U_0001_idx5_decoded.txt"
+    },
+    {
+      "index": 6,
+      "interface_number": 3,
+      "usage_page": "0x000C",
+      "usage": "0x0001",
+      "vendor_id": "0x1532",
+      "product_id": "0x0A24",
+      "release_number": "0x0200",
+      "manufacturer": "Razer",
+      "product": "Razer BlackWidow V3 Tenkeyless",
+      "path": "\\\\?\\HID#VID_1532&PID_0A24&MI_03&Col02#8&395cbb8e&0&0001#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "descriptor_bytes": 23,
+      "descriptor_bin": "hid_descriptors\\MI_03_UP_000C_U_0001_idx6.bin",
+      "descriptor_txt": "hid_descriptors\\MI_03_UP_000C_U_0001_idx6_decoded.txt"
+    },
+    {
+      "index": 7,
+      "interface_number": 1,
+      "usage_page": "0x000C",
+      "usage": "0x0001",
+      "vendor_id": "0x1532",
+      "product_id": "0x0A24",
+      "release_number": "0x0200",
+      "manufacturer": "Razer",
+      "product": "Razer BlackWidow V3 Tenkeyless",
+      "path": "\\\\?\\HID#VID_1532&PID_0A24&MI_01&Col02#8&7bf34e0&0&0001#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "descriptor_bytes": 25,
+      "descriptor_bin": "hid_descriptors\\MI_01_UP_000C_U_0001_idx7.bin",
+      "descriptor_txt": "hid_descriptors\\MI_01_UP_000C_U_0001_idx7_decoded.txt"
+    },
+    {
+      "index": 8,
+      "interface_number": 2,
+      "usage_page": "0x0001",
+      "usage": "0x0002",
+      "vendor_id": "0x1532",
+      "product_id": "0x0A24",
+      "release_number": "0x0200",
+      "manufacturer": "Razer",
+      "product": "Razer BlackWidow V3 Tenkeyless",
+      "path": "\\\\?\\HID#VID_1532&PID_0A24&MI_02#8&21992f49&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "descriptor_bytes": 85,
+      "descriptor_bin": "hid_descriptors\\MI_02_UP_0001_U_0002_idx8.bin",
+      "descriptor_txt": "hid_descriptors\\MI_02_UP_0001_U_0002_idx8_decoded.txt"
+    }
+  ],
+  "razer_hid_telemetry": {
+    "firmware_version": {
+      "status": 2,
+      "status_name": "OK",
+      "txn": 31,
+      "data_size": 4,
+      "cmd_class": 0,
+      "cmd_id": 129,
+      "payload_hex": "01020000",
+      "raw_90b_hex": "021f00000004008101020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008600"
+    },
+    "serial_number": {
+      "status": 2,
+      "status_name": "OK",
+      "txn": 31,
+      "data_size": 22,
+      "cmd_class": 0,
+      "cmd_id": 130,
+      "payload_hex": "00000000000000000000000000000000000000000000",
+      "raw_90b_hex": "021f0000001600820000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000df00"
+    },
+    "device_mode": {
+      "status": 2,
+      "status_name": "OK",
+      "txn": 31,
+      "data_size": 1,
+      "cmd_class": 0,
+      "cmd_id": 132,
+      "payload_hex": "00000000",
+      "raw_90b_hex": "021f00000001008400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008500"
+    },
+    "polling_rate": {
+      "status": 5,
+      "status_name": "UNSUPPORTED",
+      "txn": 31,
+      "data_size": 1,
+      "cmd_class": 0,
+      "cmd_id": 133,
+      "payload_hex": "00000000",
+      "raw_90b_hex": "051f00000001008500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008400"
+    },
+    "keyboard_layout": {
+      "status": 2,
+      "status_name": "OK",
+      "txn": 31,
+      "data_size": 2,
+      "cmd_class": 0,
+      "cmd_id": 134,
+      "payload_hex": "10800000",
+      "raw_90b_hex": "021f00000002008610800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001400"
+    },
+    "firmware_version_ext": {
+      "status": 2,
+      "status_name": "OK",
+      "txn": 31,
+      "data_size": 4,
+      "cmd_class": 0,
+      "cmd_id": 135,
+      "payload_hex": "01020000",
+      "raw_90b_hex": "021f00000004008701020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000"
+    },
+    "led_state_gamemode": {
+      "status": 2,
+      "status_name": "OK",
+      "txn": 31,
+      "data_size": 3,
+      "cmd_class": 3,
+      "cmd_id": 128,
+      "payload_hex": "01080000",
+      "raw_90b_hex": "021f00000003038001080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008900"
+    },
+    "led_state_macro": {
+      "status": 2,
+      "status_name": "OK",
+      "txn": 31,
+      "data_size": 3,
+      "cmd_class": 3,
+      "cmd_id": 128,
+      "payload_hex": "01070000",
+      "raw_90b_hex": "021f00000003038001070000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008600"
+    },
+    "ext_matrix_effect": {
+      "status": 2,
+      "status_name": "OK",
+      "txn": 31,
+      "data_size": 6,
+      "cmd_class": 15,
+      "cmd_id": 130,
+      "payload_hex": "010503000000",
+      "raw_90b_hex": "021f000000060f8201050300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008c00"
+    },
+    "ext_brightness_varstore": {
+      "status": 2,
+      "status_name": "OK",
+      "txn": 31,
+      "data_size": 3,
+      "cmd_class": 15,
+      "cmd_id": 132,
+      "payload_hex": "0105ff00",
+      "raw_90b_hex": "021f000000030f840105ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007300"
+    },
+    "ext_brightness_nostore": {
+      "status": 2,
+      "status_name": "OK",
+      "txn": 31,
+      "data_size": 3,
+      "cmd_class": 15,
+      "cmd_id": 132,
+      "payload_hex": "0005ff00",
+      "raw_90b_hex": "021f000000030f840005ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007200"
+    }
+  }
+}

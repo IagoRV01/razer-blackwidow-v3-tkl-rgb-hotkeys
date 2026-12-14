@@ -1,0 +1,153 @@
+05 59            ; Usage Page 0x59 (Lighting and Illumination (LampArray))
+09 01            ; Usage 0x1
+a1 01            ; Collection 0x01 (Application)
+  09 02            ; Usage 0x2
+  a1 02            ; Collection 0x02 (Logical)
+    85 01            ; Report ID 0x1
+    09 03            ; Usage 0x3
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    27 ff ff 00 00   ; Logical Maximum 0xFFFF (signed=65535, unsigned=65535)
+    75 10            ; Report Size 0x10
+    95 01            ; Report Count 0x1
+    b1 03            ; Feature 0x03 (Const, Var, Abs)
+    09 04            ; Usage 0x4
+    09 05            ; Usage 0x5
+    09 06            ; Usage 0x6
+    09 07            ; Usage 0x7
+    09 08            ; Usage 0x8
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    27 ff ff ff 7f   ; Logical Maximum 0x7FFFFFFF (signed=2147483647, unsigned=2147483647)
+    75 20            ; Report Size 0x20
+    95 05            ; Report Count 0x5
+    b1 03            ; Feature 0x03 (Const, Var, Abs)
+  c0               ; End Collection 0x00
+  09 20            ; Usage 0x20
+  a1 02            ; Collection 0x02 (Logical)
+    85 02            ; Report ID 0x2
+    09 21            ; Usage 0x21
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    27 ff ff 00 00   ; Logical Maximum 0xFFFF (signed=65535, unsigned=65535)
+    75 10            ; Report Size 0x10
+    95 01            ; Report Count 0x1
+    b1 02            ; Feature 0x02 (Data, Var, Abs)
+  c0               ; End Collection 0x00
+  09 22            ; Usage 0x22
+  a1 02            ; Collection 0x02 (Logical)
+    85 03            ; Report ID 0x3
+    09 21            ; Usage 0x21
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    27 ff ff 00 00   ; Logical Maximum 0xFFFF (signed=65535, unsigned=65535)
+    75 10            ; Report Size 0x10
+    95 01            ; Report Count 0x1
+    b1 02            ; Feature 0x02 (Data, Var, Abs)
+    09 23            ; Usage 0x23
+    09 24            ; Usage 0x24
+    09 25            ; Usage 0x25
+    09 27            ; Usage 0x27
+    09 26            ; Usage 0x26
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    27 ff ff ff 7f   ; Logical Maximum 0x7FFFFFFF (signed=2147483647, unsigned=2147483647)
+    75 20            ; Report Size 0x20
+    95 05            ; Report Count 0x5
+    b1 02            ; Feature 0x02 (Data, Var, Abs)
+    09 28            ; Usage 0x28
+    09 29            ; Usage 0x29
+    09 2a            ; Usage 0x2A
+    09 2c            ; Usage 0x2C
+    09 2d            ; Usage 0x2D
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    26 ff 00         ; Logical Maximum 0xFF (signed=255, unsigned=255)
+    75 08            ; Report Size 0x8
+    95 05            ; Report Count 0x5
+    b1 02            ; Feature 0x02 (Data, Var, Abs)
+  c0               ; End Collection 0x00
+  09 50            ; Usage 0x50
+  a1 02            ; Collection 0x02 (Logical)
+    85 04            ; Report ID 0x4
+    09 03            ; Usage 0x3
+    09 55            ; Usage 0x55
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    25 08            ; Logical Maximum 0x8 (signed=8, unsigned=8)
+    75 08            ; Report Size 0x8
+    95 02            ; Report Count 0x2
+    b1 02            ; Feature 0x02 (Data, Var, Abs)
+    09 21            ; Usage 0x21
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    27 ff ff 00 00   ; Logical Maximum 0xFFFF (signed=65535, unsigned=65535)
+    75 10            ; Report Size 0x10
+    95 08            ; Report Count 0x8
+    b1 02            ; Feature 0x02 (Data, Var, Abs)
+    09 51            ; Usage 0x51
+    09 52            ; Usage 0x52
+    09 53            ; Usage 0x53
+    09 51            ; Usage 0x51
+    09 52            ; Usage 0x52
+    09 53            ; Usage 0x53
+    09 51            ; Usage 0x51
+    09 52            ; Usage 0x52
+    09 53            ; Usage 0x53
+    09 51            ; Usage 0x51
+    09 52            ; Usage 0x52
+    09 53            ; Usage 0x53
+    09 51            ; Usage 0x51
+    09 52            ; Usage 0x52
+    09 53            ; Usage 0x53
+    09 51            ; Usage 0x51
+    09 52            ; Usage 0x52
+    09 53            ; Usage 0x53
+    09 51            ; Usage 0x51
+    09 52            ; Usage 0x52
+    09 53            ; Usage 0x53
+    09 51            ; Usage 0x51
+    09 52            ; Usage 0x52
+    09 53            ; Usage 0x53
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    26 ff 00         ; Logical Maximum 0xFF (signed=255, unsigned=255)
+    75 08            ; Report Size 0x8
+    95 18            ; Report Count 0x18
+    b1 02            ; Feature 0x02 (Data, Var, Abs)
+  c0               ; End Collection 0x00
+  09 60            ; Usage 0x60
+  a1 02            ; Collection 0x02 (Logical)
+    85 05            ; Report ID 0x5
+    09 55            ; Usage 0x55
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    25 08            ; Logical Maximum 0x8 (signed=8, unsigned=8)
+    75 08            ; Report Size 0x8
+    95 01            ; Report Count 0x1
+    b1 02            ; Feature 0x02 (Data, Var, Abs)
+    09 61            ; Usage 0x61
+    09 62            ; Usage 0x62
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    27 ff ff 00 00   ; Logical Maximum 0xFFFF (signed=65535, unsigned=65535)
+    75 10            ; Report Size 0x10
+    95 02            ; Report Count 0x2
+    b1 02            ; Feature 0x02 (Data, Var, Abs)
+    09 51            ; Usage 0x51
+    09 52            ; Usage 0x52
+    09 53            ; Usage 0x53
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    26 ff 00         ; Logical Maximum 0xFF (signed=255, unsigned=255)
+    75 08            ; Report Size 0x8
+    95 03            ; Report Count 0x3
+    b1 02            ; Feature 0x02 (Data, Var, Abs)
+  c0               ; End Collection 0x00
+  09 70            ; Usage 0x70
+  a1 02            ; Collection 0x02 (Logical)
+    85 06            ; Report ID 0x6
+    09 71            ; Usage 0x71
+    15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+    25 01            ; Logical Maximum 0x1 (signed=1, unsigned=1)
+    75 08            ; Report Size 0x8
+    95 01            ; Report Count 0x1
+    b1 02            ; Feature 0x02 (Data, Var, Abs)
+  c0               ; End Collection 0x00
+  85 07            ; Report ID 0x7
+  06 00 ff         ; Usage Page 0xFF00 (Vendor Defined (0xFF00))
+  09 02            ; Usage 0x2
+  15 00            ; Logical Minimum 0x0 (signed=0, unsigned=0)
+  26 ff 00         ; Logical Maximum 0xFF (signed=255, unsigned=255)
+  75 08            ; Report Size 0x8
+  95 3f            ; Report Count 0x3F
+  b1 02            ; Feature 0x02 (Data, Var, Abs)
+c0               ; End Collection 0x00
